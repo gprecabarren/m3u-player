@@ -1,0 +1,13 @@
+{
+  "id": "com.neko.iptv",
+  "version": "0.1.0",
+  "vendor": "Neko IPTV",
+  "type": "web",
+  "main": "index.html",
+  "title": "Neko IPTV",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "appDescription": "Tus listas en una experiencia simple y personal.",
+  "resolution": "1920x1080",
+  "disableBackHistoryAPI": false
+}
